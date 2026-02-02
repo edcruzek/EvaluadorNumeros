@@ -1,0 +1,14 @@
+C:\batman\Evaluar_numeros\bin\Debug\net10.0\Evaluar_numeros.exe
+C:\batman\Evaluar_numeros\bin\Debug\net10.0\Evaluar_numeros.deps.json
+C:\batman\Evaluar_numeros\bin\Debug\net10.0\Evaluar_numeros.runtimeconfig.json
+C:\batman\Evaluar_numeros\bin\Debug\net10.0\Evaluar_numeros.dll
+C:\batman\Evaluar_numeros\bin\Debug\net10.0\Evaluar_numeros.pdb
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.GeneratedMSBuildEditorConfig.editorconfig
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.AssemblyInfoInputs.cache
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.AssemblyInfo.cs
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.csproj.CoreCompileInputs.cache
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.dll
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\refint\Evaluar_numeros.dll
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.pdb
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\Evaluar_numeros.genruntimeconfig.cache
+C:\batman\Evaluar_numeros\obj\Debug\net10.0\ref\Evaluar_numeros.dll
